@@ -62,3 +62,17 @@ temp/
 # Local output
 output/
 outputs/
+
+# Serena
+.serena/*
+
+# AI
+.claude/*
+.codex/*
+.agents/*
+.opencode/*
+
+CLAUDE.md
+CODEX.md
+AGENTS.md
+OPENCODE.md
